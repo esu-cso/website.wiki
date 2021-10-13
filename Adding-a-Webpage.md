@@ -8,7 +8,10 @@ class TestPage(TemplateView):
     template_name = 'test.html'
 ```
 
-3. Create the path for the webpage in _django_project -> urls.py_ then under urlpatterns add the path using the same exact name you used for the views class: `path('test/', views.TestPage.as_view(), name='test'),`
+3. Create the path for the webpage in _django_project -> urls.py_ then under urlpatterns add the path using the same exact name you used for the views class:
+```py
+path('test/', views.TestPage.as_view(), name='test'),
+```
 
 4. Then you are set to link the webpage where you want 
 ```html
