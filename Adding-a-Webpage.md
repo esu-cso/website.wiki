@@ -3,7 +3,7 @@
 
 2. Create the views class under django_project -> views.py the views class template_name should have the exact same html file name 
 
-`class TestPage(TemplateView):'
+`class TestPage(TemplateView):`
 > template_name = 'test.html'`
 
 3. Create the path for the webpage in django_project > urls.py then under urlpatterns add the path using the same exact name you used for the views class 
