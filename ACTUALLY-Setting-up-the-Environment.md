@@ -19,7 +19,7 @@ Once cloned you can pull the dev branch from origin and create a new branch for 
 Within' the website repo on GitHub, in the code tab you should see a green button dropdown also labeled Code. Copy the HTTPS link, save it somewhere if you need. Open GitBash and navigate to the location you would like to store your project. You can do `cd Desktop` to save it to Desktop or your own path like `cd D:/CSO`.
 
 I recommend you configurate a username and email here:
-```shell
+```zsh
 git config --global user.name YourNameHere
 git config --global user.email YourEmail@Here.org
 ```
