@@ -3,7 +3,7 @@
 
 2. Create the views class under _django_project -> views.py_ the views class template_name should have the exact same html file name. Sub pages will be in their own views.py like _projects -> views.py_
 
-```
+```py
 class TestPage(TemplateView):
     template_name = 'test.html'
 ```
