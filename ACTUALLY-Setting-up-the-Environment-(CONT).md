@@ -12,7 +12,7 @@ then run "python manage.py"
 
 then "python -m pip install django"
 
-then "python -m install -- upgrade pip"
+then "python -m pip install --upgrade pip"
 
 then "pip install -r requirements.txt"  ** requirements.txt is required to be inside website_project folder ** 
 
