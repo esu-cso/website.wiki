@@ -16,12 +16,23 @@ Once cloned you can pull the dev branch from origin and create a new branch for 
 [Continue to next step](https://github.com/esu-cso/website/wiki/ACTUALLY-Setting-up-the-Environment-(CONT))
 
 ## GitBash
-Within' the website repo on GitHub, in the code tab you should see a green button dropdown also labeled Code. Copy the HTTPS link, save it somewhere if you need. Open GitBash and navigate to the location you would like to store your project. You can do `cd Desktop` to save it to Desktop or your own path like `cd D:/CSO`.
+Within' the website repo on GitHub, in the code tab you should see a green button dropdown also labeled Code. Copy the HTTPS link, save it somewhere if you need. Open GitBash!
 
 I recommend you configurate a username and email here:
 ```console
 git config --global user.name YourNameHere
 git config --global user.email YourEmail@Here.org
+```
+Navigate to the location you would like to store your project. You can do `cd Desktop` to save it to Desktop or your own path like `cd D:/CSO`. Then clone the repository and once cloned, go into the project:
+```console
+git clone https://github.com/esu-cso/website.git
+cd website
+```
+From here you would want to check out dev, pull that branch, and create a new branch from that one. Here are some useful commands or a [Cheat Sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet):
+
+```console
+//Switches to a different branch
+git checkout -b dev
 ```
 
 [Continue to next step](https://github.com/esu-cso/website/wiki/ACTUALLY-Setting-up-the-Environment-(CONT))
