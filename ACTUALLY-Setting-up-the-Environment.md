@@ -33,6 +33,11 @@ From here you would want to check out dev, pull that branch, and create a new br
 ```console
 //Switches to a different branch
 git checkout -b dev
+
+//Pulls any updates from the repo (for that branch checked out)
+git pull
+
+//
 ```
 
 [Continue to next step](https://github.com/esu-cso/website/wiki/ACTUALLY-Setting-up-the-Environment-(CONT))
