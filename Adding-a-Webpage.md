@@ -10,4 +10,5 @@ class TestPage(TemplateView):
 
 3. Create the path for the webpage in _django_project -> urls.py_ then under urlpatterns add the path using the same exact name you used for the views class: `path('test/', views.TestPage.as_view(), name='test'),`
 
-4. Then you are set to link the webpage where you want  `<a href="{% url 'extralife' %}" class="btn btn-secondary my-2">More info</a>`
+4. Then you are set to link the webpage where you want 
+```html <a href="{% url 'extralife' %}" class="btn btn-secondary my-2">More info</a>```
