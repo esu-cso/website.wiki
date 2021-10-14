@@ -6,6 +6,6 @@ Type these commands:
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
-If you didn't get any errors, you should be ready to go! Navigate to website_project (`cd ./website_project/) and run the code with `python manage.py runserver` in the terminal. There should be a link to click to view how the code looks.
+If you didn't get any errors, you should be ready to go! Navigate to website_project (`cd ./website_project/`) and run the code with `python manage.py runserver` in the terminal. There should be a link to click to view how the code looks.
 
 Happy Coding 🐱
