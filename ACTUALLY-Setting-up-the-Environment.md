@@ -1,5 +1,6 @@
 # Downloading what you need
 * [Visual Studio Code](https://code.visualstudio.com/download)
+**
 * [Python](https://www.python.org/downloads/)
 * [Visual Studio (Recommended)](https://visualstudio.microsoft.com/vs/community/)
 * [GitHub Desktop](https://desktop.github.com/)
