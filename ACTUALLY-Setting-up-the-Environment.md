@@ -1,5 +1,5 @@
 # Downloading what you need
-* [Python](https://www.python.org/downloads/)
+* [Python site](https://www.python.org/downloads/) or [Microsoft Store: Python](https://www.microsoft.com/en-us/p/python-310/9pjpw5ldxlz5?activetab=pivot:overviewtab)
 * [Visual Studio Code](https://code.visualstudio.com/download) and add the Python Extension for VSC [Name: Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 * [GitHub Desktop](https://desktop.github.com/)
 
