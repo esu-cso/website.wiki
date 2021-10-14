@@ -1,23 +1,14 @@
-Website enviroment setup
+# Setting up the Environment
+Open Visual Studio Code and hit `File -> Open Folder...` to open your project where you stored the repo. Open a new terminal and check that python is properly installed by putting `python` into the terminal and if it tells you the version, type `exit()` to exit.
 
-need to have python installed first and the requirements.txt inside of the website_project 
+Type these commands:
+```console
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+If you didn't get any errors, you should be ready to go! Navigate to website_project (`cd ./website_project/) and run the code with `python manage.py runserver` in the terminal. There should be a link to click to view how the code looks.
 
-commands in terminal (atleast for VSCode)
-
-** commands are written in quotations, do not write the quotations when executing the commands! **
-
-run "python" to check if you have python installed 
-
-then run "python manage.py"
-
-then "python -m pip install django"
-
-then "python -m pip install --upgrade pip"
-
-then "pip install -r requirements.txt"  ** requirements.txt is required to be inside website_project folder ** 
-
-then  "python manage.py runserver"
-
-then "python manage.py makemigrations"
-
-then "python manage.py migrate"
+Happy Coding
+ /\_/\
+( o.o )
+ > ^ <
