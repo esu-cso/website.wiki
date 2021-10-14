@@ -11,4 +11,4 @@ If you didn't get any errors, you should be ready to go! Navigate to website_pro
 Happy Coding
  /\_/\
 ( o.o )
- > ^ <
+ \> ^ <
