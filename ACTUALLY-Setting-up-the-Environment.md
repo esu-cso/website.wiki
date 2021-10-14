@@ -1,7 +1,7 @@
 # Downloading what you need
-* [Visual Studio Code](https://code.visualstudio.com/download)
-**
 * [Python](https://www.python.org/downloads/)
+* [Visual Studio Code](https://code.visualstudio.com/download)
+       Add the Python Extension for VSC [Name: Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 * [Visual Studio (Recommended)](https://visualstudio.microsoft.com/vs/community/)
 * [GitHub Desktop](https://desktop.github.com/)
 
