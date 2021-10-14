@@ -26,17 +26,31 @@ Navigate to the location you would like to store your project. You can do `cd De
 ```console
 git clone https://github.com/esu-cso/website.git
 cd website
+fetch origin
 ```
 From here you would want to check out dev, pull that branch, and create a new branch from that one. Here are some useful commands or a [Cheat Sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet):
 
 ```console
+//View all existing local branches (put -r at the end to see remote branches)
+git branch
+
 //Switches to a different branch
-git checkout -b dev
+git checkout dev
 
 //Pulls any updates from the repo (for that branch checked out)
 git pull
 
-//
+//Make a new branch
+git checkout -b NewBranchName
+
+//Stage your changes
+git add .
+
+//Commit your changes to your branch
+git commit -m "This is the message of my commit"
+
+//Push your changes to your branch
+git push
 ```
 
 [Continue to next step](https://github.com/esu-cso/website/wiki/ACTUALLY-Setting-up-the-Environment-(CONT))
