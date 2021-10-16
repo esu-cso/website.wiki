@@ -1,4 +1,4 @@
-# Setting up the Environment
+# Configuring files and Downloading Requirements
 Open Visual Studio Code and hit `File -> Open Folder...` to open your project where you stored the repo.
 
 Ask Shawn McManus, or a Board member for the `cofig.env` file.
