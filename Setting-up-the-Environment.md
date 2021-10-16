@@ -1,7 +1,7 @@
 # Configuring files and Downloading Requirements
 Open Visual Studio Code and hit `File -> Open Folder...` to open your project where you stored the repo.
 
-Ask Shawn McManus, or a Board member for the `cofig.env` file.
+Ask Shawn McManus, or a Board member for the `config.env` file. Download the file and move it to the `website_project` folder where the `manage.py` file is also stored. Double check that the config file has `DEBUG=True`
 
 Open a new terminal and check that python is properly installed by putting `python` into the terminal and if it tells you the version, type `exit()` to exit.
 
