@@ -1,5 +1,9 @@
 # Setting up the Environment
-Open Visual Studio Code and hit `File -> Open Folder...` to open your project where you stored the repo. Open a new terminal and check that python is properly installed by putting `python` into the terminal and if it tells you the version, type `exit()` to exit.
+Open Visual Studio Code and hit `File -> Open Folder...` to open your project where you stored the repo.
+
+Ask Shawn McManus, or a Board member for the `cofig.env` file.
+
+Open a new terminal and check that python is properly installed by putting `python` into the terminal and if it tells you the version, type `exit()` to exit.
 
 Type these commands:
 ```console
